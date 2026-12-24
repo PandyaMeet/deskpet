@@ -2,7 +2,7 @@
 
 A small 3D-printed desk pet with cat ears, an animated OLED face and a lot of feelings. It asks for pets, purrs when it gets them, sulks when it is ignored and gets properly angry if you poke it when it did not ask.
 
-![The finished Deskpet in white and black, front and back](docs/images/deskpet.jpg)
+![The finished Deskpet in white and black, front and back](deskpet.jpg)
 
 ## What it does
 
@@ -67,9 +67,9 @@ Power the MPU6500 from 3V3. Check the voltage markings on your OLED, amplifier a
 
 ## Printing
 
-[`hardware/deskpet.gcode.3mf`](hardware/deskpet.gcode.3mf) has all the parts on one plate, already sliced.
+[`deskpet.gcode.3mf`](deskpet.gcode.3mf) has all the parts on one plate, already sliced.
 
-![The print plate, with the body, top cover and two ears](docs/images/print-plate.png)
+![The print plate, with the body, top cover and two ears](print-plate.png)
 
 | Setting | Value |
 | --- | --- |
@@ -117,6 +117,6 @@ Volume, patience, how often it asks for pets and other settings are under **KNOB
 
 ```
 firmware/Deskpet/Deskpet.ino    Arduino sketch
-hardware/deskpet.gcode.3mf      Sliced print file for the Bambu Lab A1
-docs/images/                    Pictures used in this README
+deskpet.gcode.3mf               Sliced print file for the Bambu Lab A1
+deskpet.jpg, print-plate.png    Pictures used in this README
 ```
